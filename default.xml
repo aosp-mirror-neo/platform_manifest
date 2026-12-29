@@ -1,46 +1,47 @@
 <manifest>
   <remote name="aosp" fetch=".." review="https://android-review.googlesource.com/" />
   <default revision="androidx-javascriptengine-release" remote="aosp" />
-  <project path="build/make" name="platform/build" revision="6b172fc9e3dd93ee2595f1ddec3f2ea8864c7abd" upstream="androidx-javascriptengine-release" />
+  <project path="build/make" name="platform/build" revision="74b5a68267cdeabdf9f573eba3ea890c386e972c" upstream="androidx-javascriptengine-release" />
 
   
   
   <project path="external/dexter" name="platform/tools/dexter" clone-depth="1" revision="7bc2c8ccf1db5bd95d471f52ecfe732b5722ff61" upstream="androidx-javascriptengine-release" />
-  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="53076a6335bdf80bf5fddcb4bcfaed0f799e1119" upstream="androidx-javascriptengine-release" />
-  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="7703cb279ada2d0156e63fe5a8593867f0f2bc7b" upstream="androidx-javascriptengine-release" />
-  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="c1ec109734afbbb016dae6e5c42d602e43c8c78f" upstream="androidx-javascriptengine-release" />
-  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="304410e63a5426aa480a450f7386b3e1ff240096" upstream="androidx-javascriptengine-release" />
-  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="9e5fbd1fc6960bbea8a1df74b0e046f1e1b2d986" upstream="androidx-javascriptengine-release" />
-  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="8e9881454df1a01d4de12623355bee4d577956ba" upstream="androidx-javascriptengine-release" />
+  <project path="external/noto-fonts" name="platform/external/noto-fonts" clone-depth="1" revision="c9210cec0ab155ac7dfb8a7b16f18b22a77f92c4" upstream="androidx-javascriptengine-release" />
+  <project path="external/webview_support_interfaces" name="platform/external/webview_support_interfaces" clone-depth="1" revision="ab0a632226e3ff122ae24bf17d29c1923e6865ea" upstream="androidx-javascriptengine-release" />
+  <project path="external/icing" name="platform/external/icing" clone-depth="1" revision="95711420e902a938bc70d1aca2b00fbad03b8c34" upstream="androidx-javascriptengine-release" />
+  <project path="external/icu" name="platform/external/icu" clone-depth="1" revision="3454a8acd20c2a47b81addf19df5e9be3c7cb6be" upstream="androidx-javascriptengine-release" />
+  <project path="external/sqlite" name="platform/external/sqlite" clone-depth="1" revision="3f496f45328be47e5ca85786febb13b0d7949799" upstream="androidx-javascriptengine-release" />
+  <project path="external/abseil-cpp" name="platform/external/abseil-cpp" clone-depth="1" revision="5a46dabcdfc6f9c89307cc73779fc864f420da8f" upstream="androidx-javascriptengine-release" />
   <project path="external/ink-stroke-modeler" name="platform/external/ink-stroke-modeler" clone-depth="1" revision="6cc88454220223252d5e7cb22fc46518b5595a0e" upstream="androidx-javascriptengine-release" />
-  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="c3f63a190a4ea384c71eb9d665bace5295854168" upstream="androidx-javascriptengine-release" />
+  <project path="external/libyuv" name="platform/external/libyuv" clone-depth="1" revision="1861c00005cd584128fbead7777a60a200ca1712" upstream="androidx-javascriptengine-release" />
 
   
-  <project path="external/compose-hero-benchmarks/pokedex-compose" name="platform/external/compose-hero-benchmarks/pokedex-compose" clone-depth="1" revision="24fdf7e85c609990bba1388f5a6586ff80033222" upstream="androidx-javascriptengine-release" />
-  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="3133f89e9947c94cda102d514583a117ae7c64fe" upstream="androidx-javascriptengine-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-compose" name="platform/external/compose-hero-benchmarks/pokedex-compose" clone-depth="1" revision="b102fc09c66192c2202ef7e8eb97a1d74ce1a62e" upstream="androidx-javascriptengine-release" />
+  <project path="external/compose-hero-benchmarks/pokedex-views" name="platform/external/compose-hero-benchmarks/pokedex-views" clone-depth="1" revision="96a1b3f3c26858ebe252250b64a87ae7875a3d55" upstream="androidx-javascriptengine-release" />
 
   
-  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="24a7e90629553667d2c1f5f748e5c5242790f7e5" upstream="androidx-javascriptengine-release" />
+  <project path="external/protobuf" name="platform/external/protobuf" clone-depth="1" revision="0b194dae05d00d6ae57869a154ed46b790eb2131" upstream="androidx-javascriptengine-release" />
 
-  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="554ec2c1ece82dcbe358592caf4c86a11ea49e62" upstream="androidx-javascriptengine-release" />
-  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="79e91bd68d260b0206fcda5096299c8f90c545f4" upstream="androidx-javascriptengine-release" />
-  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="851612a9d0995f9f030c45e51fdbdbd9d9918389" upstream="androidx-javascriptengine-release" />
-  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="251b645818727eead0be7b7d6ccf759216f2cf97" upstream="androidx-javascriptengine-release" />
-  <project path="prebuilts/androidx/credentials" name="platform/prebuilts/androidx/credentials" clone-depth="1" revision="696b3a573f93f6d14df6d230936e12f055569846" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/android-cli" name="platform/prebuilts/androidx/android-cli" clone-depth="1" revision="98751fd718407c75e614377496d85736d1ed70fa" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/chrome-for-testing" name="platform/prebuilts/androidx/chrome-for-testing" clone-depth="1" revision="dbf9ae408cc6ebfbe235bb3268b0a3036f183609" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/external" name="platform/prebuilts/androidx/external" clone-depth="1" revision="1cf52e1eb11829b6135b710a4386a3f44bdea9b6" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/internal" name="platform/prebuilts/androidx/internal" clone-depth="1" revision="413725069f54b3a9ff3b7f22229508e1b86a0591" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/javascript-for-kotlin" name="platform/prebuilts/androidx/javascript-for-kotlin" clone-depth="1" revision="0b40e3feffd3d801424ff0c36f4bdf93b00b2b0d" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/credentials" name="platform/prebuilts/androidx/credentials" clone-depth="1" revision="dbd26bab8d879bb89cb189b926805183661c824a" upstream="androidx-javascriptengine-release" />
   <project path="prebuilts/androidx/exoplayer" name="platform/prebuilts/androidx/exoplayer" clone-depth="1" revision="8759893b15627e09a76140ae550f478c782d3387" upstream="androidx-javascriptengine-release" />
-  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="e964c87dde73c275700d72094db553f32005f569" upstream="androidx-javascriptengine-release" />
-  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="03f7c4ad2d85b7544ef8e312549512bdf47cad1d" upstream="androidx-javascriptengine-release" />
-  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="fef01423161eab24e2161fc18d92b274df891a6c" upstream="androidx-javascriptengine-release" />
-  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="1a6d11d65dc98899ca80703bd423cc242d504ff9" upstream="androidx-javascriptengine-release" />
-  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="f0bb4b2f6fc866efa9715d0ae55d6411cfdb00f8" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/ink" name="platform/prebuilts/androidx/ink" clone-depth="1" revision="9704ec4a89841ba8a5c4b801ae1a4b14f3008b0f" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/traceprocessor" name="platform/prebuilts/androidx/traceprocessor" clone-depth="1" revision="d14d2f28f8433b049a25babbed8810ef922000ef" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/konan" name="platform/prebuilts/androidx/konan" clone-depth="1" revision="2e5d38cce6c6082d96b4cc87662c59fa9900b537" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/webgpu" name="platform/prebuilts/androidx/webgpu" clone-depth="1" revision="b4f2cb6d1a4e610af54041e8171879c9484824c3" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/androidx/xr" name="platform/prebuilts/androidx/xr" clone-depth="1" revision="44572b383582b235a37e210ecf7a96791252a603" upstream="androidx-javascriptengine-release" />
 
   
   
-  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="51f2d6f749feae218536e0596b279d1e1586bce3" upstream="androidx-javascriptengine-release" />
+  <project path="tools/metalava" name="platform/tools/metalava" clone-depth="1" revision="18fdca5d7ecc3f7c1666c171ce5c79d2f7647688" upstream="androidx-javascriptengine-release" />
   
-  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="cf98c774bbb4d744834587b7c6cd3ab2e2bfd708" upstream="androidx-javascriptengine-release" />
-  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="6ee344afaaf545fd5fe9c297f3dd75f46c8a9509" upstream="androidx-javascriptengine-release" />
-  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="9363243d397eeb7562c37dc9f2ac598d9fe0d860" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/checkstyle" name="platform/prebuilts/checkstyle" clone-depth="1" revision="c889d59802c1a2fe893703367065fe28f3cabc8b" upstream="androidx-javascriptengine-release" />
+  <project path="tools/repohooks" name="platform/tools/repohooks" clone-depth="1" revision="08f33706b7f742441a2cfaf308cd16d4445b4396" upstream="androidx-javascriptengine-release" />
+  <project path="tools/fetch_artifact" name="tools/fetch_artifact" clone-depth="1" revision="6994eb260cda6fd37259bd8bc001008d7022b8e7" upstream="androidx-javascriptengine-release" />
   
   <project path="prebuilts/protobuf" name="platform/prebuilts/protobuf" clone-depth="1" revision="1032661b632ef1325de4c4829008dab8571c346e" upstream="androidx-javascriptengine-release" />
   <project path="prebuilts/build-tools" name="platform/prebuilts/build-tools" clone-depth="1" revision="0ec4a700ffd7ab29a0923cabf8252a21b8faae55" upstream="androidx-javascriptengine-release" />
@@ -48,10 +49,10 @@
 
   
   
-  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="5ad30823d19a42d382f0c75ff6c0a33ba1a69db5" upstream="androidx-javascriptengine-release" />
+  <project path="tools/external/gradle" name="platform/tools/external/gradle" clone-depth="1" revision="1143a4158b33e92d9c0e5df65fa2c6ee66ac0de0" upstream="androidx-javascriptengine-release" />
 
   
-  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="7a377aec6fb7227abe067f94d6eec73d72c707b5" upstream="androidx-javascriptengine-release">
+  <project path="prebuilts/fullsdk-darwin/platforms" name="platform/prebuilts/fullsdk/platforms" clone-depth="1" revision="1941bec35aa5f1a20dfe141ece67e917c37cdd86" upstream="androidx-javascriptengine-release">
     <linkfile src="." dest="prebuilts/fullsdk-linux/platforms" />
   </project>
   <project path="prebuilts/fullsdk-darwin/sources" name="platform/prebuilts/fullsdk/sources" clone-depth="1" revision="1bac2b5aac64015a87ee2e9d347e1e2120a532c7" upstream="androidx-javascriptengine-release">
@@ -59,13 +60,13 @@
   </project>
 
   
-  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="27bab7ce17ce69cd0518f578224c73d36317f513" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/fullsdk-darwin/build-tools" name="platform/prebuilts/fullsdk-darwin/build-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="316aa9cdaad9e32fb8fa0f49343c1343ab558806" upstream="androidx-javascriptengine-release" />
   <project path="prebuilts/fullsdk-darwin/cmdline-tools" name="platform/prebuilts/fullsdk-darwin/cmdline-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="259b6a33db4ae6e34ce4121c79b48b222f9815ff" upstream="androidx-javascriptengine-release" />
   <project path="prebuilts/fullsdk-darwin/platform-tools" name="platform/prebuilts/fullsdk-darwin/platform-tools" clone-depth="1" groups="notdefault,platform-darwin" revision="13202462d4a40b3fe83c1b01360ace04479612de" upstream="androidx-javascriptengine-release" />
   <project path="prebuilts/fullsdk-darwin/tools" name="platform/prebuilts/fullsdk-darwin/tools" clone-depth="1" groups="notdefault,platform-darwin" revision="204b8813ffedef10214a4afe04c843f1ee9e4fe7" upstream="androidx-javascriptengine-release" />
 
   
-  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="f6bc17e486ec6f348a0eda25d73b213793150777" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/fullsdk-linux/build-tools" name="platform/prebuilts/fullsdk-linux/build-tools" clone-depth="1" groups="notdefault,platform-linux" revision="c7120b827635e40707b9302af0f663cb38dab193" upstream="androidx-javascriptengine-release" />
   <project path="prebuilts/fullsdk-linux/cmdline-tools" name="platform/prebuilts/fullsdk-linux/cmdline-tools" clone-depth="1" groups="notdefault,platform-linux" revision="066e40b1aba006cf95698c9d34a5c50ff992f5d8" upstream="androidx-javascriptengine-release" />
   <project path="prebuilts/fullsdk-linux/platform-tools" name="platform/prebuilts/fullsdk-linux/platform-tools" clone-depth="1" groups="notdefault,platform-linux" revision="68d919a17ba52ce5540cc47bcd890885c0c95fe8" upstream="androidx-javascriptengine-release" />
   <project path="prebuilts/fullsdk-linux/tools" name="platform/prebuilts/fullsdk-linux/tools" clone-depth="1" groups="notdefault,platform-linux" revision="2d5e66a40bd1e6d43ee458efea6f1dd5d5166a59" upstream="androidx-javascriptengine-release" />
@@ -73,14 +74,14 @@
 
   
   
-  <project path="prebuilts/fullsdk-darwin/ndk-bundle" name="toolchain/prebuilts/ndk-darwin/r27" clone-depth="1" groups="notdefault,platform-darwin" revision="ca75344ceaacb4e90888371aa3b640d8f4fbcfa8" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/fullsdk-darwin/ndk/30.0.16248370" name="toolchain/prebuilts/ndk-darwin/r30" clone-depth="1" groups="notdefault,platform-darwin" revision="0a1d5ed939c42a7bf50e8a7889b783e55471c65b" upstream="androidx-javascriptengine-release" />
   <project path="prebuilts/fullsdk-darwin/cmake" name="platform/prebuilts/cmake/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="7aea7e9880110799088cd1de509886871078306f" upstream="androidx-javascriptengine-release">
     <linkfile src="bin/cmake" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/cmake" />
   </project>
   <project path="prebuilts/fullsdk-darwin/ninja" name="platform/prebuilts/ninja/darwin-x86" groups="notdefault,platform-darwin" clone-depth="1" revision="5bee7476abca3c2636af60438fb140dcd14c8674" upstream="androidx-javascriptengine-release">
     <linkfile src="ninja" dest="prebuilts/fullsdk-darwin/native-build-tools/bin/ninja" />
   </project>
-  <project path="prebuilts/fullsdk-linux/ndk-bundle" name="toolchain/prebuilts/ndk/r27" clone-depth="1" groups="notdefault,platform-linux" revision="c10f924035e63032e504dc84b73bb4a0d84d23af" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/fullsdk-linux/ndk/30.0.16248370" name="toolchain/prebuilts/ndk/r30" clone-depth="1" groups="notdefault,platform-linux" revision="92537cd408ece74f1a3d0fe608932c14221e796e" upstream="androidx-javascriptengine-release" />
   <project path="prebuilts/fullsdk-linux/cmake" name="platform/prebuilts/cmake/linux-x86" groups="notdefault,platform-linux" clone-depth="1" revision="e57c88d59d7d8408a32b16425158fd2aa64e2b3e" upstream="androidx-javascriptengine-release">
     <linkfile src="bin/cmake" dest="prebuilts/fullsdk-linux/native-build-tools/bin/cmake" />
   </project>
@@ -90,16 +91,19 @@
 
   
   
-  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="89560f624c9ca238198be9cc476e3e467c68496d" upstream="androidx-javascriptengine-release" />
-  <project path="prebuilts/jdk/jdk25" name="platform/prebuilts/jdk/jdk25" clone-depth="1" revision="34ad489a126b45a2bc13a1ff28498ad59d6917ce" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/jdk/jdk21" name="platform/prebuilts/jdk/jdk21" clone-depth="1" revision="d9a1145d040ca0d552ede289b0b654c182c45f68" upstream="androidx-javascriptengine-release" />
+  <project path="prebuilts/jdk/jdk25" name="platform/prebuilts/jdk/jdk25" clone-depth="1" revision="4373daeb67c46289be07ce06ab6d58cb6cc33686" upstream="androidx-javascriptengine-release" />
 
   
-  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="6278fed36b2c2f19e9d6cc0833006e717068500b" upstream="androidx-javascriptengine-release" />
+  <project path="golden" name="platform/frameworks/support-golden" clone-depth="1" revision="cfaac88c96069a13f4fdb72fc583a9a1b5be5a6e" upstream="androidx-javascriptengine-release" />
 
   
 
   
-  <project path="frameworks/support" name="platform/frameworks/support" revision="ebfabe3588025b959c66c9ade0d62884b853d5b4" upstream="androidx-javascriptengine-release" />
+  <project path="frameworks/support" name="platform/frameworks/support" revision="891c162619abb0ceeca640f854667384fcbce036" upstream="androidx-javascriptengine-release">
+    <linkfile src=".agents" dest=".agents" />
+    <linkfile src="development/branch-config/androidx-main.properties" dest="androidx-branch.properties" />
+  </project>
   
 
   <repo-hooks in-project="platform/tools/repohooks" enabled-list="pre-upload" />
